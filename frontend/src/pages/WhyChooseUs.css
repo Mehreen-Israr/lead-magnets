@@ -1,0 +1,421 @@
+/* Why Choose Us Page Styles */
+.why-choose-us {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Banner Container */
+.banner-container {
+  position: relative;
+  width: 100%;
+  height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 0 0 50px 50px;
+}
+
+/* Banner Background */
+.banner-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('../assets/Bgimg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+/* Semi-transparent Overlay */
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 2;
+}
+
+/* Banner Content */
+.banner-content {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.banner-title {
+  
+  color: #F8BD0A ;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  line-height: 1.2;
+}
+
+.banner-subtitle {
+  color: white;
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-weight: 400;
+  line-height: 1.6;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+  opacity: 0.95;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Advantages Section */
+.advantages-section {
+  padding: 120px 0;
+  background: #ffffff;
+  position: relative;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.section-title123 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 700;
+
+    color: #bc900b ;
+ /* color: #3b3939;*/
+  margin-top: 0;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(45deg, #f9f9f9, #ffffff);
+  border-radius: 2px;
+}
+
+.section-subtitle123 {
+  font-size: clamp(1.1rem, 2vw, 1.3rem);
+  color: #5c5a5a;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Advantages Grid */
+.advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 50px;
+  margin-top: 80px;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Advantage Cards */
+.advantage-card {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+
+  padding: 50px 40px;
+  border-radius: 16px;
+  text-align: left;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(50px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.advantage-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(38, 37, 29, 0.1), transparent);
+  transition: left 0.6s ease;
+}
+
+.advantage-card:hover::before {
+  left: 100%;
+}
+
+.advantage-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(52, 152, 219, 0.3);
+}
+
+.advantage-icon {
+  font-size: 3rem;
+  margin-bottom: 24px;
+  display: block;
+  color: #3498db;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.advantage-icon-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.advantage-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #F8BD0A;
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.advantage-description {
+  color: #bdc3c7;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
+/* Animation Classes */
+.advantage-card.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Slide Animations */
+.slide-left {
+  transform: translateX(-50px) translateY(50px);
+}
+
+.slide-left.animate-in {
+  transform: translateX(0) translateY(0);
+}
+
+.slide-right {
+  transform: translateX(50px) translateY(50px);
+}
+
+.slide-right.animate-in {
+  transform: translateX(0) translateY(0);
+}
+
+.slide-up {
+  transform: translateY(50px);
+}
+
+.slide-up.animate-in {
+  transform: translateY(0);
+}
+
+/* CTA Section */
+.cta-section {
+  padding: 10px 0;
+  margin-bottom: 90px;
+  
+  text-align: center;
+  opacity: 0;
+  transform: translateY(50px) scale(0.95);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cta-section.animate-in {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.cta-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cta-title {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 700;
+  color: #3b3939;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.cta-subtitle {
+  font-size: clamp(1.1rem, 2vw, 1.3rem);
+  color: #5c5a5a;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.cta-button123 {
+  background: linear-gradient(45deg, #FFD700, #FFA500);
+  color: #000;
+  border: none;
+  padding: 20px 40px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3);
+  position: relative;
+  overflow: hidden;
+  height:60px;
+}
+
+.cta-button123::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, #FFA500, #FFD700);
+  transition: left 0.4s ease;
+  z-index: -1;
+}
+
+.cta-button123:hover::before {
+  left: 0;
+}
+
+.cta-button123:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(69, 69, 67, 0.4);
+}
+
+.cta-button123:active {
+  transform: translateY(-2px) scale(1.02);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .advantages-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .advantage-card {
+    padding: 30px 25px;
+    margin: 0 10px;
+  }
+  
+  .banner-container {
+    height: 100vh;
+    padding: 0 15px;
+  }
+  
+  .banner-content {
+    max-width: 100%;
+    padding: 0 15px;
+  }
+  
+  .banner-title {
+    margin-bottom: 15px;
+  }
+  
+  .advantages-section {
+    padding: 80px 0;
+  }
+  
+  .section-header {
+    margin-bottom: 60px;
+  }
+  
+  .cta-section {
+    padding: 80px 0;
+  }
+  
+  .cta-button {
+    padding: 18px 35px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-content {
+    padding: 0 10px;
+  }
+  
+  .banner-overlay {
+    background: rgba(0, 0, 0, 0.6);
+  }
+  
+  .advantage-card {
+    padding: 25px 20px;
+    margin: 0 5px;
+  }
+  
+  .advantages-grid {
+    gap: 25px;
+  }
+  
+  .container {
+    padding: 0 15px;
+  }
+}
+
+/* Landscape orientation on mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+  .banner-container {
+    height: 100vh;
+  }
+  
+  .banner-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 10px;
+  }
+  
+  .banner-subtitle {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+  }
+}
+
+/* Smooth scrolling for the entire page */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Performance optimizations */
+.advantage-card,
+.cta-section {
+  will-change: transform, opacity;
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  .advantage-card,
+  .cta-section,
+  .cta-button {
+    transition: none;
+    animation: none;
+  }
+  
+  .advantage-card.animate-in,
+  .cta-section.animate-in {
+    opacity: 1;
+    transform: none;
+  }
+}

@@ -1,0 +1,355 @@
+/* Growth Plan Section Styles */
+.growth-plan-section {
+  padding: 120px 0;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0a0a0a 100%);
+  position: relative;
+  overflow: hidden;
+  font-family: 'Oswald', sans-serif;
+}
+
+.growth-plan-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 80%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 80% 20%, rgba(255, 165, 0, 0.1) 0%, transparent 50%);
+  z-index: 0;
+}
+
+.growth-plan-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.growth-plan-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.growth-plan-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.growth-plan-subtitle {
+  font-size: 1.2rem;
+  color: #ccc;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Swiper Carousel Custom Styles */
+.pricing-carousel-container {
+  position: relative;
+  margin-top: 60px;
+  overflow: hidden; /* Hide partial cards */
+}
+
+.pricing-swiper {
+  width: 100%;
+  height: auto;
+  padding: 30px 0 20px 0; /* Extra top padding for badges */
+  max-width: 800px; /* Limit width to fit only 2 cards */
+  margin: 0 auto;
+}
+
+.pricing-swiper .swiper-slide {
+  width: 350px; /* Fixed width for all cards */
+  min-width: 350px; /* Ensure minimum width */
+  max-width: 350px; /* Ensure maximum width */
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  height: auto;
+}
+
+/* Pricing Card Styles */
+.pricing-card {
+  background: rgba(30, 30, 30, 0.8);
+  border-radius: 15px;
+  padding: 60px 30px 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: visible;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 350px;
+  max-width: 350px;
+  height: 100%;
+  min-height: 500px;
+}
+
+.pricing-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  border-color: rgba(255, 215, 0, 0.3);
+}
+
+.pricing-card.popular {
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  background: linear-gradient(135deg, rgba(40, 40, 40, 0.9) 0%, rgba(30, 30, 30, 0.9) 100%);
+}
+
+/* Popular Badge */
+.popular-badge {
+  position: absolute;
+  top: -20px; /* Moved higher */
+  left: 50%;
+  transform: translateX(-50%);
+  background: #FFD700;
+  color: #000;
+  padding: 10px 25px; /* Increased padding */
+  font-size: 0.9rem;
+  font-weight: 700;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  white-space: nowrap; /* Prevent text wrapping */
+  z-index: 100; /* Ensure it's on top */
+  text-align: center;
+  border-radius: 20px;
+  width: 140px;
+}
+
+/* Discount Badge */
+.discount-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #ff4444;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(255, 68, 68, 0.3);
+}
+
+/* Plan Header */
+.plan-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.plan-logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 215, 0, 0.1);
+  margin: 0 auto 1rem;
+}
+
+.plan-logo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.plan-name {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.25rem;
+}
+
+.plan-platform {
+  color: #ccc;
+  font-size: 1rem;
+}
+
+/* Plan Pricing */
+.plan-pricing {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.plan-original-price {
+  color: #999;
+  text-decoration: line-through;
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.plan-price {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #FFD700;
+  margin-bottom: 0.5rem;
+}
+
+.plan-price .period {
+  font-size: 1rem;
+  color: #ccc;
+  font-weight: 400;
+}
+
+.free-trial {
+  color: #FFD700;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Plan Features */
+.plan-features {
+  flex: 1;
+  margin-bottom: 2rem;
+}
+
+.plan-features ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.plan-features li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  color: #ccc;
+  font-size: 1rem;
+}
+
+.plan-features .check-icon {
+  width: 18px;
+  height: 18px;
+  color: #FFD700;
+  flex-shrink: 0;
+}
+
+/* Plan Actions */
+.plan-subscribe-btn {
+  background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+  color: #000;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 25px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: block;
+  text-align: center;
+  width: 100%;
+}
+
+.plan-subscribe-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 215, 0, 0.3);
+}
+
+/* Swiper Navigation Styles */
+.pricing-swiper .swiper-button-next,
+.pricing-swiper .swiper-button-prev {
+  color: #FFD700;
+  background: rgba(255, 215, 0, 0.1);
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  margin-top: -25px;
+}
+
+.pricing-swiper .swiper-button-next:after,
+.pricing-swiper .swiper-button-prev:after {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.pricing-swiper .swiper-button-next:hover,
+.pricing-swiper .swiper-button-prev:hover {
+  background: rgba(255, 215, 0, 0.2);
+  transform: scale(1.1);
+}
+
+.pricing-swiper .swiper-pagination-bullet {
+  background: rgba(255, 215, 0, 0.5);
+}
+
+.pricing-swiper .swiper-pagination-bullet-active {
+  background: #FFD700;
+}
+
+/* Mobile responsive styles for one complete card */
+@media (max-width: 768px) {
+  .pricing-carousel-container {
+    overflow: hidden; /* Keep hidden for clean look */
+    touch-action: pan-x; /* Allow horizontal touch scrolling */
+  }
+  
+  .pricing-swiper {
+    max-width: 100%; /* Full width on mobile */
+    padding: 20px 10px; /* Reduced padding on mobile */
+    overflow: hidden; /* Keep hidden for clean look */
+    touch-action: pan-x; /* Allow horizontal touch scrolling */
+  }
+  
+  .pricing-swiper .swiper-slide {
+    width: 100% !important; /* Full width on mobile */
+    min-width: 100% !important;
+    max-width: 100% !important;
+    touch-action: pan-x; /* Allow horizontal touch scrolling */
+  }
+  
+  .pricing-card {
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    touch-action: pan-x; /* Allow horizontal touch scrolling */
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .growth-plan-section {
+    padding: 80px 0;
+  }
+  
+  .growth-plan-title {
+    font-size: 2.5rem;
+  }
+  
+  .growth-plan-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .pricing-card {
+    padding: 30px 20px;
+  }
+  
+  .plan-price {
+    font-size: 2rem;
+  }
+  
+  .plan-name {
+    font-size: 1.5rem;
+  }
+  
+  .plan-features li {
+    font-size: 0.9rem;
+  }
+  
+  .plan-subscribe-btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
